@@ -1,0 +1,5 @@
+# .NET / C#
+bin/
+obj/
+TestResults/
+
